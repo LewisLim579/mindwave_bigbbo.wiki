@@ -10,3 +10,5 @@ http://androcode.tistory.com/17
 
 
 distributionUrl=https\://services.gradle.org/distributions/gradle-3.3-all.zip
+
+git remote add {별명} https://git.heroku.com/happyappb2b.git
